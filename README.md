@@ -440,6 +440,7 @@ Educational materials and documentation to try out Gemini CLI if you're new.
 - [Gemini CLI limits & pricing (QuotaBurn)](https://quotaburn.com/gemini-cli-limits/?utm_source=awesome-gemini-cli&utm_medium=referral) - Source-linked guide to Gemini CLI daily request quotas, the free-tier change, and per-token API cost.
 - [MCP servers, harness by harness (RigFit)](https://rigfit-harness.vercel.app/mcp-servers-by-harness/?utm_source=awesome-gemini-cli&utm_medium=referral) - One MCP server (Context7) configured in Gemini CLI's settings.json alongside Claude Code, Codex CLI, OpenCode and goose, using each tool's documented syntax, with sources dated.
 - [Video skills and MCP servers for coding agents (Takes)](https://gettakes.app/video-agents?utm_source=awesome-gemini-cli&utm_medium=referral) - 47 skills, MCP servers and tools for making video with Gemini CLI and other agents, each with its install line.
+- [Kite](https://kite.new/?utm_source=awesome-gemini-cli&utm_medium=referral) - Collaborative design canvas with a hosted remote MCP server (Streamable HTTP + OAuth). Gemini CLI can create and edit real layers (frames, text, components, auto layout) in a file your team edits live, then copy frames as HTML, React or Tailwind. Free plan. Install: `gemini mcp add --transport http kite https://kite.new/api/mcp`.
 
 ## Non-Gemini CLI
 
