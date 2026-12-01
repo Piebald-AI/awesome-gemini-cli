@@ -224,6 +224,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [a11ied](https://github.com/hypothesi/a11ied) - Gemini CLI extension for accessibility testing. It connects the a11ied MCP server: WCAG and ARIA lookups, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. Install: `gemini extensions install https://github.com/hypothesi/a11ied`.
 - [Sniptide](https://github.com/Dino-Kupinic/sniptide) - Gemini CLI extension for Sniptide, an open-source, self-hostable pastebin with optional end-to-end encrypted pastes: connects the hosted Sniptide MCP server so Gemini can search, read and save your code snippets and collections. Works with a self-hosted instance too. AGPL-3.0 (MCP and CLI packages MIT). Install: `gemini extensions install https://github.com/Dino-Kupinic/sniptide`.
 - [PPHTML-BD](https://github.com/Krocean/PPHTML-BD) - Agent Skill that packs HTML pages into one `.pptm` so they run live inside the PowerPoint slide show (scrolling, animation, canvas, inputs). Installs to `~/.agents/skills`, which Gemini CLI discovers.
+- [Thalius Hippocampus](https://github.com/thalius-ai/hippocampus-plugin) - Gemini CLI extension for Thalius Hippocampus: connects the hosted Hippocampus MCP server (OAuth sign-in, no API key) so Gemini CLI can search, read and quote a team's documents with their page and link, and save notes back.
 
 ## Development Tools & Utilities
 
