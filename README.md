@@ -223,6 +223,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [AdKit](https://github.com/adkit/ads-mcp) - Gemini CLI extension for running ads: read campaign results, create and edit campaigns, and search competitor ads on Google, Meta, TikTok, LinkedIn, Reddit, X, Microsoft and Pinterest Ads, through AdKit's hosted MCP server. Changes are saved as drafts until you publish them. Install: `gemini extensions install https://github.com/adkit/ads-mcp`.
 - [a11ied](https://github.com/hypothesi/a11ied) - Gemini CLI extension for accessibility testing. It connects the a11ied MCP server: WCAG and ARIA lookups, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. Install: `gemini extensions install https://github.com/hypothesi/a11ied`.
 - [Sniptide](https://github.com/Dino-Kupinic/sniptide) - Gemini CLI extension for Sniptide, an open-source, self-hostable pastebin with optional end-to-end encrypted pastes: connects the hosted Sniptide MCP server so Gemini can search, read and save your code snippets and collections. Works with a self-hosted instance too. AGPL-3.0 (MCP and CLI packages MIT). Install: `gemini extensions install https://github.com/Dino-Kupinic/sniptide`.
+- [PPHTML-BD](https://github.com/Krocean/PPHTML-BD) - Agent Skill that packs HTML pages into one `.pptm` so they run live inside the PowerPoint slide show (scrolling, animation, canvas, inputs). Installs to `~/.agents/skills`, which Gemini CLI discovers.
 
 ## Development Tools & Utilities
 
