@@ -467,6 +467,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [AssetFeed](https://assetfeed.com/mcp) - Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, and a tracker of what finance and crypto sources say about assets. Streamable HTTP with OAuth sign-in or an API key; free accounts get 100 credits a month. Add with: `gemini mcp add --transport http assetfeed https://api.assetfeed.com/mcp`.
 - [AlphaOSINT YouTube Transcripts](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts) - Remote MCP server for Gemini CLI that fetches the transcript of one or many YouTube videos or Shorts, with timestamps, language selection and optional video metadata, through `https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts`.
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships. Runs locally with no API key. Install: `npx -y -p soloknuckle soloknuckle-mcp`.
+
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
