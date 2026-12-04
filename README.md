@@ -468,6 +468,7 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [AlphaOSINT YouTube Transcripts](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts) - Remote MCP server for Gemini CLI that fetches the transcript of one or many YouTube videos or Shorts, with timestamps, language selection and optional video metadata, through `https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts`.
 
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Zero-config local MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships. Runs locally with no API key. Install: `npx -y -p soloknuckle soloknuckle-mcp`.
+- [MimikFlow](https://mimikflow.com/features/mcp?utm_source=awesome-gemini-cli&utm_medium=referral) - Hosted MCP server for MimikFlow, an AI SDR for LinkedIn B2B prospecting: check account, campaign and pipeline status, search prospects and add them to a campaign, approve drafted messages, read and answer prospect conversations, adjust targeting and see booked meetings. Remote Streamable HTTP with OAuth sign-in; the server is closed source. Requires a MimikFlow Pro plan or higher (from €97/month), 14-day free trial without a card. Add with `gemini mcp add --transport http mimikflow https://mimikflow.com/api/mcp`, or install the extension with `gemini extensions install https://github.com/mohamedalani/mimikflow-mcp`, then `/mcp auth mimikflow`.
 
 ## Frameworks
 
