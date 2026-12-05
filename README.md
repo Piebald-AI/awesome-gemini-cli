@@ -228,6 +228,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [PPHTML-BD](https://github.com/Krocean/PPHTML-BD) - Agent Skill that packs HTML pages into one `.pptm` so they run live inside the PowerPoint slide show (scrolling, animation, canvas, inputs). Installs to `~/.agents/skills`, which Gemini CLI discovers.
 - [Thalius Hippocampus](https://github.com/thalius-ai/hippocampus-plugin) - Gemini CLI extension for Thalius Hippocampus: connects the hosted Hippocampus MCP server (OAuth sign-in, no API key) so Gemini CLI can search, read and quote a team's documents with their page and link, and save notes back.
 - [VariantGate](https://github.com/Clensh/variantgate-agent) - Gemini CLI extension that asks a person before Gemini CLI runs a shell command, writes or edits a file: a `BeforeTool` hook holds each call until a person says yes in the VariantGate inbox (alerts by email, Slack, Teams or Telegram), standing rules answer the routine calls, and a no blocks that one call and tells the model why. Also adds the approvals MCP server and two Agent Skills. The extension and clients are MIT; the approval service is hosted, free for 100 requests a month. Install: `gemini extensions install https://github.com/Clensh/variantgate-agent`.
+- [Desearch](https://github.com/Desearch-ai/mcp-desearch) - Gemini CLI extension that connects to Desearch's hosted MCP server to search the web and public social platforms with a Desearch API key. Install: `gemini extensions install https://github.com/Desearch-ai/mcp-desearch`.
 
 ## Development Tools & Utilities
 
