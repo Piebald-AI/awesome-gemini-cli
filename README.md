@@ -239,6 +239,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [Social Media Skills](https://github.com/Distinctfulhq/social-media-skills) - Eleven Agent Skills for social media research that Gemini CLI loads from `~/.gemini/skills`: posts that beat each creator's own usual, videos rising this month, creator teardowns, comment and buyer questions, newsletter angles, a weekly plan and reviews of your own posts. MIT, no account needed. Install: `npx skills add Distinctfulhq/social-media-skills`.
 - [SensAI Free Skills](https://github.com/sensai-academy/sensai-free-skills?utm_source=awesome-gemini-cli&utm_medium=referral) - Eight content-editing and AI search skills.
 - [SocialFaktory](https://github.com/socialfaktory/socialfaktory-gemini-extension) - Gemini CLI extension for SocialFaktory: connects its hosted MCP server (OAuth sign-in, no API key) so Gemini CLI can write posts in a brand's voice, make short videos, and schedule and publish them on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. Needs a SocialFaktory account; scheduling, publishing and generating need a paid plan. Install: `gemini extensions install https://github.com/socialfaktory/socialfaktory-gemini-extension`.
+- [qa-skills](https://github.com/yuga-hashimoto/qa-skills) - 12 QA and test-engineering Agent Skills (test planning, bug reproduction, flaky test triage, Playwright/mobile QA) with a zero-dependency installer that supports Gemini CLI (`~/.gemini/skills`). MIT.
 
 ## Development Tools & Utilities
 
@@ -325,6 +326,8 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [continuous-improvement](https://github.com/naimkatiman/continuous-improvement) - Hooks and skills for coding agents, installed into Gemini CLI with `npx continuous-improvement install --target gemini --hooks`: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. Gemini CLI runs the hooks only in a trusted folder.
 - [Lidnight](https://lidnight.app/en/?utm_source=awesome-gemini-cli&utm_medium=referral) - Paid macOS menu bar app (Apple Silicon, macOS 13+, one-time purchase with a free trial) that connects to Gemini CLI hooks to show which sessions are working or waiting, alongside Claude Code, Codex and other agents, and keeps a MacBook awake with the lid closed only while an agent is still running.
 - [Openbar](https://github.com/wrr-studio/OpenBar) - Open-source app that lists Gemini CLI sessions in the MacBook notch (and in a floating island on Windows and Linux) through Gemini CLI's hooks, beside Claude Code, Codex and other agents. Shows each session's tools and last reply, opens its terminal, and types your reply into it.
+- [testslim](https://github.com/yuga-hashimoto/testslim) - Single-binary Go CLI that compresses verbose Go, Jest, Pytest, Playwright, and Gradle test output by 80-95% so Gemini CLI loops avoid burning context tokens on passing test logs. MIT.
+- [mobcli](https://github.com/yuga-hashimoto/mobcli) - Token-efficient Go CLI and bundled `SKILL.md` for controlling Android ADB and iOS Simulator via compact semantic UI trees (`@e1`/`@e2`). MIT.
 
 ## Browser Extensions
 
