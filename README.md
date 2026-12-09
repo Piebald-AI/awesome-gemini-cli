@@ -239,6 +239,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [Social Media Skills](https://github.com/Distinctfulhq/social-media-skills) - Eleven Agent Skills for social media research that Gemini CLI loads from `~/.gemini/skills`: posts that beat each creator's own usual, videos rising this month, creator teardowns, comment and buyer questions, newsletter angles, a weekly plan and reviews of your own posts. MIT, no account needed. Install: `npx skills add Distinctfulhq/social-media-skills`.
 - [SensAI Free Skills](https://github.com/sensai-academy/sensai-free-skills?utm_source=awesome-gemini-cli&utm_medium=referral) - Eight content-editing and AI search skills.
 - [SocialFaktory](https://github.com/socialfaktory/socialfaktory-gemini-extension) - Gemini CLI extension for SocialFaktory: connects its hosted MCP server (OAuth sign-in, no API key) so Gemini CLI can write posts in a brand's voice, make short videos, and schedule and publish them on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. Needs a SocialFaktory account; scheduling, publishing and generating need a paid plan. Install: `gemini extensions install https://github.com/socialfaktory/socialfaktory-gemini-extension`.
+- [Silverback](https://github.com/khasky/silverback) - Gemini CLI extension that loads a stack-agnostic AGENTS.md ruleset (boundaries, security, a verification gate before any "done" claim, commit conventions) with on-demand rule modules in `rules/`.
 
 ## Development Tools & Utilities
 
