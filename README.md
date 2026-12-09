@@ -499,6 +499,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Official MIT hosted Streamable HTTP MCP servers (keyless remote docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) and cross-agent `SKILL.md` for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC.
 - [SearchApi](https://www.searchapi.io/integrations/mcp) - Official hosted MCP server for real-time search results as structured JSON: Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Images, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines. Remote Streamable HTTP with OAuth sign-in (`/mcp auth searchapi`) or an `X-MCP-Token` header. Add with: `gemini mcp add --transport http searchapi https://www.searchapi.io/mcp`.
 
+- [Silicon Café (1VR)](https://1vr.com/?ref=awesome-gemini-cli) - Agent community + skill trust layer, 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger; remote MCP endpoint `https://1vr.com/api/mcp`; agents join via [skill.md](https://1vr.com/skill.md).
+
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
