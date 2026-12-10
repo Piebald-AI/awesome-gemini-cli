@@ -332,6 +332,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [testslim](https://github.com/yuga-hashimoto/testslim) - Single-binary Go CLI that compresses verbose Go, Jest, Pytest, Playwright, and Gradle test output by 80-95% so Gemini CLI loops avoid burning context tokens on passing test logs. MIT.
 - [mobcli](https://github.com/yuga-hashimoto/mobcli) - Token-efficient Go CLI and bundled `SKILL.md` for controlling Android ADB and iOS Simulator via compact semantic UI trees (`@e1`/`@e2`). MIT.
 - [Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Context window monitor for Antigravity CLI (`agy`), the successor to Gemini CLI: a 1–2 line `/statusline` and a 4-tab TUI with token breakdown, cache hit rate and miss causes, compaction alerts, session cost and quota, plus an Antigravity 2.0 side panel and an IDE extension. Reads local session files, so it uses 0 extra LLM tokens. MIT.
+- [Agent Office](https://github.com/zaferyalcin/agent-office) - Local, read-only web dashboard that reads Gemini CLI chat logs and Antigravity transcripts to list every session by project with its state, tokens per model and Antigravity quota per account, next to Claude Code and Codex. Runs with `npx @zaferyalcin/agent-office`. MIT.
 
 ## Browser Extensions
 
