@@ -332,6 +332,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [testslim](https://github.com/yuga-hashimoto/testslim) - Single-binary Go CLI that compresses verbose Go, Jest, Pytest, Playwright, and Gradle test output by 80-95% so Gemini CLI loops avoid burning context tokens on passing test logs. MIT.
 - [mobcli](https://github.com/yuga-hashimoto/mobcli) - Token-efficient Go CLI and bundled `SKILL.md` for controlling Android ADB and iOS Simulator via compact semantic UI trees (`@e1`/`@e2`). MIT.
 - [Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Context window monitor for Antigravity CLI (`agy`), the successor to Gemini CLI: a 1–2 line `/statusline` and a 4-tab TUI with token breakdown, cache hit rate and miss causes, compaction alerts, session cost and quota, plus an Antigravity 2.0 side panel and an IDE extension. Reads local session files, so it uses 0 extra LLM tokens. MIT.
+- [GameSkill](https://gameskill.dev/game-feel-skill?utm_source=awesome-gemini-cli&utm_medium=referral) - 33 MIT game-feel, 3D combat, and roguelike Agent Skills (`SKILL.md` + zero-dependency ES module kits) installable into Gemini CLI and Antigravity (`.agents/skills/`) via `npx skills add gdfsdjj145/awesome-game-skill` ([GitHub](https://github.com/gdfsdjj145/awesome-game-skill)), paired with 28 live 60fps browser sandboxes (65ms hit-stop, dodge-roll i-frames, coyote time, attack token queues, 3D frustum culling). Optional Pro packs for full Godot 4 / Unity source, shaders & WAVs.
 
 ## Browser Extensions
 
