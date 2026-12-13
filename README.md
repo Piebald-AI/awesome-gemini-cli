@@ -349,6 +349,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [Agent Office](https://github.com/zaferyalcin/agent-office) - Local, read-only web dashboard that reads Gemini CLI chat logs and Antigravity transcripts to list every session by project with its state, tokens per model and Antigravity quota per account, next to Claude Code and Codex. Runs with `npx @zaferyalcin/agent-office`. MIT.
 - [Dogoyoko](https://dogoyoko.com/) - Paid native desktop pet for macOS and Windows that sits on the Dock or taskbar and shows Gemini CLI (and other coding agents) thinking, using tools, and finishing, with a "Done!" bark when the task ends. Closed source, one-time purchase.
 
+- [BrainStack](https://brainstack.pages.dev) - Free GEMINI.md generator and copy-paste templates that give Gemini CLI and other AI coding tools persistent rules, memory, and project context.
 ## Browser Extensions
 
 - [Open in AI Agent for Gmail](https://openinaiagent.com/?utm_source=awesome-gemini-cli&utm_medium=referral) - Open-source Chrome, Edge and Firefox extension ([GitHub](https://github.com/thomasoclegg/gmail-to-agent)) that right-clicks single or multiple Gmail threads directly into separate named `gemini -i` or Antigravity (`agy`) sessions in your working folder, plus unread inbox triage up to 25 threads.
