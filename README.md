@@ -254,6 +254,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [HaryAI](https://github.com/haryai-com/plugins) - Gemini CLI extension with two Agent Skills: `haryai-media` makes images, videos and audio, and `haryai-models` runs chat-model work, through the HaryAI API at below official prices. It picks the model that does the job for the least money and asks before a paid run. Needs a HaryAI key (`HARYAI_KEY` or `~/.haryai/key`). MIT. Install: `gemini extensions install https://github.com/haryai-com/plugins`.
 - [Rush](https://github.com/phnx-labs/rush-mcp) - Gemini CLI extension (remote MCP server, `GEMINI.md` and six skills) that hands a task to an agent on Rush, the platform for building and running your own agents: it does the work in its own cloud sandbox and returns a pull request with checks, a review, a report or files, with every step and the run's cost on the record. OAuth sign-in at `https://api.phoenix.so/mcp`. Install: `gemini extensions install https://github.com/phnx-labs/rush-mcp`.
 - [The SEO Agent](https://github.com/jeremy665/theseoagent-mcp) - Gemini CLI extension for site audits, keyword research and article drafts through MCP. Requires a paid account and an API key.
+- [Rankmaxxing](https://github.com/justrank/seo-geo-rankmaxxing) - SEO and GEO skills: get your business listed, cited and found by search and AI engines.
 
 ## Development Tools & Utilities
 
