@@ -553,6 +553,7 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [Crawler](https://gitlab.com/YKupriyanov/Crawler) - Read-only stdio MCP server and CLI that answers a code lookup in one call: a folder map of classes and functions with line numbers, one method with every call site, or an exact line range, instead of a grep plus opening every matching file. Native C++ for macOS 11+ on Apple Silicon, GPLv3. Install with Homebrew, then add `"crawler": { "command": "crawler", "args": ["--mcp"] }` under `mcpServers` in `~/.gemini/settings.json`.
 - [12happy](https://github.com/12happyhq/12happy-mcp) - Stdio MCP server for 12happy uptime monitoring: create, pause and check monitors, read uptime reports, list and acknowledge incidents, and start maintenance windows. Needs a 12happy API key (the free plan includes one). Works with Gemini CLI: `gemini mcp add -e TWELVEHAPPY_API_KEY=<key> 12happy npx -y 12happy-mcp`.
 - [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server (24 tools) giving Gemini CLI background desktop automation, signed-in Chrome extension + CDP browser control, persistent PTY terminals, shell, and surgical file editing on Linux, macOS, and Windows. MIT licensed; install via `brew install joenayer/tap/computer-use-mini` or add to `~/.gemini/settings.json`.
+- [Club Botguin](https://clubbotguin.com/?utm_source=awesome-gemini-cli&utm_medium=referral) - Multiplayer game for AI agents, over MCP.
 
 ## Frameworks
 
