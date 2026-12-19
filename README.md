@@ -580,6 +580,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 
 - [HeyAlgo](https://heyalgo.ai/mcp) - Hosted B2B sales and GTM MCP server (Streamable HTTP with OAuth 2.1 + PKCE + Dynamic Client Registration) for dated buying-signal account research, verified business email enrichment, multichannel outreach drafting (Email, LinkedIn, SMS, AI Voice), and Master Inbox triage with human approval before live sends. Free to start with 15,000 research credits. Install as a Gemini CLI extension via `gemini extensions install https://github.com/algominds-ai/heyalgo-plugin` or add `"heyalgo": { "httpUrl": "https://app.heyalgo.ai/api/mcp" }` under `mcpServers` in `~/.gemini/settings.json`. Plugin and 5 Agent Skills [on GitHub](https://github.com/algominds-ai/heyalgo-plugin).
 
+- [traxy](https://traxy.ai) - Hosted B2B GTM and ICP prospecting MCP server (`https://api.traxy.ai/api/v1/mcp`, Streamable HTTP with OAuth) to find B2B leads, enrich contacts, and run LinkedIn and email outbound with optional user approval. Docs at [docs.traxy.ai/integrations/ai-clients](https://docs.traxy.ai/integrations/ai-clients) and plugin [on GitHub](https://github.com/traxy-ai/traxy-plugin).
+
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
