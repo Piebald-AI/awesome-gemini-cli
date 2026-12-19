@@ -362,9 +362,10 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [Agent Office](https://github.com/zaferyalcin/agent-office) - Local, read-only web dashboard that reads Gemini CLI chat logs and Antigravity transcripts to list every session by project with its state, tokens per model and Antigravity quota per account, next to Claude Code and Codex. Runs with `npx @zaferyalcin/agent-office`. MIT.
 - [Dogoyoko](https://dogoyoko.com/) - Paid native desktop pet for macOS and Windows that sits on the Dock or taskbar and shows Gemini CLI (and other coding agents) thinking, using tools, and finishing, with a "Done!" bark when the task ends. Closed source, one-time purchase.
 - [TabRetake](https://github.com/gnawbit/tabretake) - Agent skill and local CLI that turns web app flows into repeatable README GIFs and 9:16 demo videos from editable JSON steps or screen recordings.
-
 - [BrainStack](https://brainstack.pages.dev) - Free GEMINI.md generator and copy-paste templates that give Gemini CLI and other AI coding tools persistent rules, memory, and project context.
 - [PromptPad](https://github.com/aaravchour/PromptPad) - Free, offline native Markdown editor for Gemini CLI's Ctrl+G external-editor hand-off, with a heading outline, find and replace and live preview; Save and return sends the prompt back.
+- [AI Coding 福利站导航 / AI Coding Welfare Navigator](https://ai.6659993.xyz/) - MIT-licensed Chinese directory tracking registration and daily check-in credit offers, model-rate and availability snapshots, setup helpers and domestic mirrors for 19 third-party API relay services used with Claude Code, Codex and similar coding agents; live data is dated and community-maintained.
+
 
 ## Browser Extensions
 
