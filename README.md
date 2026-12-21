@@ -594,6 +594,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [cachescope](https://github.com/TranHoaiPhu/cachescope) - Zero-dependency read-only stdio MCP server and Gemini CLI extension (`gemini extensions install https://github.com/TranHoaiPhu/cachescope`) for offline prompt cache forensics, root-cause miss attribution (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL break-even simulation.
 - [Fax for Agents](https://github.com/faxforagents/mcp) - Official MCP server for Fax for Agents, a fax API for AI agents. Gemini CLI prepares a document, gets an exact quote, sends the fax after a person approves it and reads the receipt. Runs locally (`npx -y faxforagents-mcp`) or hosted at `https://mcp.faxforagents.com/mcp/`. Also a Gemini CLI extension: `gemini extensions install https://github.com/faxforagents/gemini-extension`.
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`, also ships `gemini-extension.json`): checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
