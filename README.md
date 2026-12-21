@@ -367,6 +367,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [BrainStack](https://brainstack.pages.dev) - Free GEMINI.md generator and copy-paste templates that give Gemini CLI and other AI coding tools persistent rules, memory, and project context.
 - [PromptPad](https://github.com/aaravchour/PromptPad) - Free, offline native Markdown editor for Gemini CLI's Ctrl+G external-editor hand-off, with a heading outline, find and replace and live preview; Save and return sends the prompt back.
 - [AI Coding 福利站导航 / AI Coding Welfare Navigator](https://ai.6659993.xyz/) - MIT-licensed Chinese directory tracking registration and daily check-in credit offers, model-rate and availability snapshots, setup helpers and domestic mirrors for 19 third-party API relay services used with Claude Code, Codex and similar coding agents; live data is dated and community-maintained.
+- [llmswap](https://github.com/richard7ao/llmswap) - Open-source account switcher for Claude Code, Codex and Gemini CLI. Gemini accounts each get a private `GEMINI_CLI_HOME` (run with `llmswap run gemini:2`), listed next to the others in one terminal dashboard and macOS menu bar. MIT.
 - [agentdiet](https://github.com/rktdev/agentdiet) - Local CLI (`npx agentdiet`) that reports the tokens Gemini CLI and other coding agents load at session start from MCP tool schemas, skills and instruction files, flags duplicate instructions, and trims them with SHA-256 backups for byte-for-byte restore. MIT.
 
 ## Browser Extensions
