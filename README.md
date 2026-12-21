@@ -386,6 +386,7 @@ Services that expose Gemini CLI functionality through standard API protocols.
 - [cliproxy-rs](https://github.com/vayungodara/cliproxy-rs) - Rust rewrite of CLIProxyAPI with a built-in dashboard. Serves the Gemini API on a local endpoint (`GOOGLE_GEMINI_BASE_URL`), so Gemini CLI can run on Gemini API keys or on signed-in Claude and ChatGPT accounts.
 - [FreeAITokens](https://github.com/timchosen/freeaitokens) - Runs Gemini CLI (`npx freeaitokens gemini`) on the free tiers of AI providers through one local endpoint that speaks the Gemini API, switching provider when one hits its limit.
 - [AI Relay](https://github.com/MoyuFamily/ai-relay) - Lightweight open-source (MIT) personal multi-relay AI API gateway with native Gemini (`/v1beta`), OpenAI (`/v1`, `/v1/responses`), and Claude (`/v1/messages`) support, Tier failover, 429 cooldown, balance probing, 1-click Cloudflare/Vercel/Docker deploy, and zero-pollution local CLI.
+- [Siftctx](https://github.com/niranravindran/siftctx) - Local proxy that compresses Gemini CLI tool output (build logs, JSON, grep results) before it reaches the model, keeping errors and relevant lines; the full original stays retrievable through MCP. Run it with `siftctx wrap gemini`. Apache-2.0.
 
 ## Prompts
 
