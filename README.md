@@ -277,6 +277,8 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [apple-photos-trips](https://github.com/tonydzi/apple-photos-trips) - Gemini CLI extension with an Agent Skill and a read-only Python script that answers "where was I and when" from the local Apple Photos library on macOS: select photos by date range, GPS radius or UUID and group them into trips. No network, never exports media or changes the library.
 - [DexTrading](https://github.com/DexTradingApp/dextrading-skills) - Gemini CLI extension with a free, read-only remote MCP server and three Agent Skills: on-chain traders to copy, wallet report cards, smart-money buys and meme coin narratives. No API key. Install: `gemini extensions install https://github.com/DexTradingApp/dextrading-skills`.
 
+- [CoreForge 10](https://github.com/HalMaor/coreforge10-gemini-cli) - Native Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`, and `skills/coreforge-cf10/SKILL.md`) and local multi-core CPU SIMD + GPU Tri-Pool 2-tool stdio MCP server for macOS Apple Silicon, Linux `x86_64`, and Windows 10/11 `x64` (`winget install 9N8HXPTDFX46 --source msstore`) that offloads multi-file PDF/OCR/Word/Excel extraction, multi-megabyte JSONL/CSV log reduction, saved HTML/Markdown chunking, keyword code search, and SQLite/Cloudflare D1 SQL packing to local hardware with zero cloud document egress. Install extension via `gemini extensions install https://github.com/HalMaor/coreforge10-gemini-cli`; 14-day no-card full-GPU trial at [coreforge10.com](https://coreforge10.com/#trial?utm_source=awesome-gemini-cli&utm_medium=referral&ref=awesomegeminicli&ch=github).
+
 ## Development Tools & Utilities
 
 Tools that enhance your development workflow when using Gemini CLI.
