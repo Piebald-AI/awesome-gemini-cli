@@ -277,6 +277,8 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [apple-photos-trips](https://github.com/tonydzi/apple-photos-trips) - Gemini CLI extension with an Agent Skill and a read-only Python script that answers "where was I and when" from the local Apple Photos library on macOS: select photos by date range, GPS radius or UUID and group them into trips. No network, never exports media or changes the library.
 - [DexTrading](https://github.com/DexTradingApp/dextrading-skills) - Gemini CLI extension with a free, read-only remote MCP server and three Agent Skills: on-chain traders to copy, wallet report cards, smart-money buys and meme coin narratives. No API key. Install: `gemini extensions install https://github.com/DexTradingApp/dextrading-skills`.
 
+- [All Peril Maps (Hail & Wind Weather Maps)](https://github.com/HalMaor/allperilmaps-gemini-cli) - Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`, and `skills/all-peril-maps/SKILL.md`) connecting to the hosted Streamable HTTP MCP server (`https://app.allhailmaps.com/mcp`) for 50-state U.S. 10-year (`2017–2026`) multi-sensor hail (`0.75"+`), damaging wind, and tornado storm-swath mapping, street-address Date-of-Loss chronology, and 2-page Combined Claim PDFs ([allhailmaps.com](https://allhailmaps.com/?ref=awesomegeminicli&ch=github)). MIT. Install: `gemini extensions install https://github.com/HalMaor/allperilmaps-gemini-cli`.
+
 ## Development Tools & Utilities
 
 Tools that enhance your development workflow when using Gemini CLI.
