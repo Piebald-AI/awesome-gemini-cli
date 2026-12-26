@@ -92,6 +92,7 @@ Alternative user interfaces and frontends for interacting with Gemini CLI beyond
 - [Korvai](https://trykorvai.com/?utm_source=awesome-gemini-cli&utm_medium=referral) - Desktop video editor for Mac and Windows that you drive by chatting with Gemini CLI (or Claude Code, Codex, Qwen Code), which cuts a real multitrack timeline: filler-word and pause removal, word-by-word captions, 9:16/1:1 reframing, voice cleanup, music ducking and motion graphics. Every AI turn is one undo step; no AI credits, runs on your own plan. Paid, from $19/month, no free trial.
 - [Codevalanche](https://github.com/Radovar-com/Codevalanche) - Open-source desktop app for Windows and Linux that runs Gemini CLI alongside Claude Code, Codex and local models, with diffs per turn, approvals and parallel agents.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) - Free, open-source (MIT) macOS app (Apple Silicon) that runs Gemini CLI alongside Claude Code, Codex, OpenCode and 25 more coding agents in a grid of tmux-backed terminals that keep running when the app closes, with git worktree tasks, diff review and remote Mac or Linux devices over SSH
+- [.tandem](https://github.com/mburaksayici/.tandem) - Free, open-source (MIT) desktop app for macOS, Windows and Linux that runs Gemini CLI alongside Claude Code, Codex and other agents, with one queue for approvals.
 
 ## Forks
 
