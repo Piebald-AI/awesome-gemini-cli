@@ -153,7 +153,8 @@ Modified versions of Gemini CLI with enhanced features or alternative model supp
 - [Worklyn](https://github.com/worklyn-ai/worklyn) - Open-source (Apache-2.0), self-hosted web app that runs Gemini CLI, Claude Code and Codex as a supervised team across your own machines: a manager agent plans, specialists build in parallel, an AI reviewer and a security check go over each change, and nothing merges until a person approves it in the app or on Telegram.
 - [tmux-canopy](https://github.com/jonmosco/tmux-canopy) - Daemon-free tmux sidebar that browses sessions, windows, and panes in a searchable tree and reads Gemini CLI hooks to show which agents are working or waiting for input, jump to the next one needing approval, and reply inline without switching panes. Also supports Claude Code, Codex, OpenCode and others. Apache-2.0, Linux/macOS, installs via TPM.
 - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
-  
+  - [Alook](https://alook.ai/multiplayer-ai) - Open-source (Apache-2.0) multiplayer team chat workspace where teammates connect local Gemini CLI, Claude Code, Codex, and OpenCode agents into shared channels with explicit `@mention` routing and zero token markup.
+
 ## Commands & Extensions
 
 **👉 See also: [Awesome Gemini CLI Extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions)** \
