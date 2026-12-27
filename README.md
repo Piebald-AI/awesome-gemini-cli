@@ -391,6 +391,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [terminal-autostart](https://github.com/usama-sh/terminal-autostart) - Command-line tool that opens Gemini CLI automatically in every new zsh or bash terminal. Exit Gemini CLI to return to the normal shell, and turn it off with one command.
 - [AI Coding Client Config Generator (Codelux)](https://codelux.io/en/tools/config-generator/?utm_source=awesome-gemini-cli&utm_medium=referral) - Free, 100% browser-local config generator for Gemini CLI (`~/.gemini/.env`, `/v1beta` curl probes, auth troubleshooting) and 10 other AI coding agents with zero API key upload.
 - [Skarn](https://getskarn.com/install/?mtm_campaign=install&mtm_source=awesome-gemini-cli&mtm_medium=referral) - Command-line scanner that reads Gemini CLI session logs and configuration on your machine and reports leaked credentials, risky hooks and risky MCP servers, with detected credentials redacted. Closed source, with a free tier.
+- [agentleak](https://github.com/Mayanknishad9/agentleak) - Finds API keys and passwords saved in Gemini CLI's local logs under `~/.gemini/tmp`, shows them masked in the terminal or a local dashboard, and redacts them after you confirm. Single Go binary that runs locally; also covers Claude Code, Codex, Cursor, Copilot CLI, Cline, opencode and Aider.
 
 ## Browser Extensions
 
