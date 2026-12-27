@@ -409,6 +409,7 @@ Services that expose Gemini CLI functionality through standard API protocols.
 - [AI Relay](https://github.com/MoyuFamily/ai-relay) - Lightweight open-source (MIT) personal multi-relay AI API gateway with native Gemini (`/v1beta`), OpenAI (`/v1`, `/v1/responses`), and Claude (`/v1/messages`) support, Tier failover, 429 cooldown, balance probing, 1-click Cloudflare/Vercel/Docker deploy, and zero-pollution local CLI.
 - [Tokens On Me](https://tokens-on.me/) - Hosted gateway for workshops, courses, and hackathons: the organizer connects a provider API key and shares one link, and each participant runs Gemini CLI with their own token, budget, and end date, without seeing the key. Account required; the first allowance has no service fee, then paid. Also works with Claude Code and Codex.
 - [Gemini App2API](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Node.js 4-protocol gateway (`/v1beta/models/*`, `/v1/*`, `/v1/messages`, `/mcp`) and multimodal generation hub (Nano Banana images, Lyria 3.5 music, Veo video) that runs official Gemini CLI via `GOOGLE_GEMINI_BASE_URL` over direct Google OAuth HTTP/2 with multi-account pooling and failover.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted gateway that answers Gemini CLI on the Gemini API with any model of the project. Setup: https://docs.kaeso.app/coding-agents/gemini-cli
 
 ## Prompts
 
@@ -627,6 +628,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [Upwatchly](https://upwatchly.com/mcp/) - Remote MCP server for checking monitor history, investigating incidents and managing uptime checks over Streamable HTTP.
 - [Fileverity](https://fileverity.com/en/docs/mcp?utm_source=awesome-gemini-cli&utm_medium=referral) ([GitHub](https://github.com/Fileverity/fileverity-mcp)) - Gemini CLI extension and hosted Streamable HTTP MCP server (`https://mcp.fileverity.com/mcp`) that checks files for AI generation and tampering: AI-written text in 7 languages, AI-generated or edited images with a heat map, cloned voices, and forged or altered documents, plus grammar and plagiarism checks. OAuth sign-in; checks use workspace credits. Install: `gemini extensions install https://github.com/Fileverity/fileverity-mcp`.
 - [You.com](https://github.com/brainsparker/gemini-cli-youcom) - Gemini CLI extension that adds You.com web search (`you-search`) and page extraction (`you-extract`) through You.com's hosted MCP server. Works without an API key; add a key to use the authenticated endpoint. Install: `gemini extensions install https://github.com/brainsparker/gemini-cli-youcom`.
+- [Arcmira](https://arcmira.com/mcp) - Remote MCP server for Gemini CLI that searches indexed YouTube and podcast transcripts, returns timestamped lines and watch links, and supports mention monitoring. Install with: `gemini mcp add --scope user --transport http arcmira https://mcp.arcmira.com/mcp`
+- [Carbium](https://github.com/carbium-sh/carbium-js) - Local stdio MCP server for Solana, packaged as a Gemini CLI extension: RPC and DAS reads, router quotes, unsigned router transactions, token data and docs search. Quotes and eight public RPC methods work with no key; DAS and the other RPC methods need a service key. MIT. Install: `gemini extensions install https://github.com/carbium-sh/carbium-js`.
 
 ## Frameworks
 
