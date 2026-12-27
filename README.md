@@ -409,6 +409,7 @@ Services that expose Gemini CLI functionality through standard API protocols.
 
 ## MCP Servers
 
+- [GRAF](https://github.com/yshishenya/graf-gemini-extension) - Official Gemini CLI extension and hosted read-only Streamable HTTP MCP server (`https://rec.2brain.pro/mcp`, OAuth 2.1 + PKCE, no API keys) for meeting summaries, action items, speaker-attributed transcripts, and cross-meeting search (`gemini extensions install https://github.com/yshishenya/graf-gemini-extension`).
 Model Context Protocol servers that enable Gemini CLI integration with other AI tools.
 
 - [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) ([GitHub](https://github.com/jeremy665/au-compliance-mcp)) - Free MIT MCP server (zero-auth Streamable HTTP + offline stdio) and Agent Skill for Australian ATO Mod-89 ABN & 10% GST checks, Privacy Act APP 1.7-1.9 ADM audits, state call-recording laws, and 14 Australian AI studies.
