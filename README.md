@@ -409,9 +409,9 @@ Services that expose Gemini CLI functionality through standard API protocols.
 
 ## MCP Servers
 
-- [GRAF](https://github.com/yshishenya/graf-gemini-extension) - Official Gemini CLI extension and hosted read-only Streamable HTTP MCP server (`https://rec.2brain.pro/mcp`, OAuth 2.1 + PKCE, no API keys) for meeting summaries, action items, speaker-attributed transcripts, and cross-meeting search (`gemini extensions install https://github.com/yshishenya/graf-gemini-extension`).
 Model Context Protocol servers that enable Gemini CLI integration with other AI tools.
 
+- [GRAF](https://github.com/yshishenya/graf-gemini-extension) - Official Gemini CLI extension and hosted read-only Streamable HTTP MCP server (`https://rec.2brain.pro/mcp`, OAuth 2.1 + PKCE, no API keys) for meeting summaries, action items, speaker-attributed transcripts, and cross-meeting search (`gemini extensions install https://github.com/yshishenya/graf-gemini-extension`).
 - [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/) ([GitHub](https://github.com/jeremy665/au-compliance-mcp)) - Free MIT MCP server (zero-auth Streamable HTTP + offline stdio) and Agent Skill for Australian ATO Mod-89 ABN & 10% GST checks, Privacy Act APP 1.7-1.9 ADM audits, state call-recording laws, and 14 Australian AI studies.
 - [Agent Nexus](https://github.com/Strategiumfinancepartner/AgentNexus) - Continuous discovery registry and live health observability for 730+ remote MCP servers and APIs with tool schema validation and split-fleet detection. Free tier with 1,000 requests/day. Remote Streamable HTTP endpoint: https://agentnexus.app/mcp.
 - [emem](https://github.com/Vortx-AI/emem) - Shared, signed and content-addressed memory of the physical world that AI agents can read, cite, transfer and independently verify. 127 tools. Remote Streamable HTTP. OAuth sign-in on first use. Install: `gemini extensions install https://emem.dev/gemini-extension.json`.
