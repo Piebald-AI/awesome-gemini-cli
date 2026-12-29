@@ -659,6 +659,7 @@ Educational materials and documentation to try out Gemini CLI if you're new.
 Cool projects that don't pertain to Gemini CLI specifically but do utilitize Gemini.
 
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. Includes a `/notfair:gemini` cross-model review skill that runs Gemini as a second-opinion gate on ad campaigns, SEO metadata, and schema markup. MIT, ~2.9k stars.
+- [Antigravity Resets](https://reset-antigravity.com/?utm_source=awesome-gemini-cli&utm_medium=referral) - Open-source real-time tracker for Google Antigravity global Gemini quota resets with verified X Snowflake timestamps, a 26-week reset heatmap, cadence estimator, 5-locale email/RSS alerts, SVG badges, and a public JSON API.
 
 ## Contributing
 
