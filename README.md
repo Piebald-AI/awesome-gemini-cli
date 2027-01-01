@@ -64,6 +64,7 @@ Core tools and resources maintained by the Gemini CLI team.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - The official open-source AI agent that brings the power of Gemini directly into your terminal. Features context-aware coding assistance, file manipulation, and command execution capabilities.
 - [Gemini CLI cookbook](https://github.com/google-gemini/cookbook) - Official collection of examples and guides demonstrating best practices for using the Gemini API. Essential resource for developers getting started.
 - [Run Gemini CLI](https://github.com/google-github-actions/run-gemini-cli) - Official GitHub Action that seamlessly integrates Gemini into your CI/CD pipeline, enabling automated code reviews, testing, and documentation generation.
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON locally.
 
 ## Interfaces
 
@@ -289,6 +290,7 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [Awesome CLI for Agents](https://github.com/PerrinYong/awesome-cli-for-agents) - Gemini CLI extension (`gemini-extension.json` + Agent Skill `cli-for-agents`) and curated catalog of 94 verified structured (`--json`), non-interactive, token-lean CLI tools and headless micro-engines across nine software engineering workflows (output compaction, AST/codebase graphs, AXTree headless browsers, parallel Git worktrees, CI/CD diagnosis, databases/Office docs, headless 3D/typesetting, and static/SARIF checks). Includes a [searchable web directory](https://perrinyong.github.io/awesome-cli-for-agents/?utm_source=awesome-gemini-cli&utm_medium=referral) and single-request `llms.txt` index. CC0-1.0. Install: `gemini extensions install https://github.com/PerrinYong/awesome-cli-for-agents`.
 - [The Jobs API](https://github.com/thejobsapi/skills) - Search jobs by title, city or remote status in Gemini CLI and open the original postings. Try the daily US sample without an API key.
 - [Hookdeck](https://github.com/hookdeck/agent-skills) - Official Gemini CLI extension (`gemini-extension.json` + Agent Skills) backed by the hosted Streamable HTTP MCP server (`https://mcp.hookdeck.com`, OAuth) for Hookdeck Event Gateway, Outpost, and Hookdeck Inspect. MIT. Install: `gemini extensions install https://github.com/hookdeck/agent-skills`.
+- [FlagOS Skills](https://github.com/flagos-ai/skills) - Gemini CLI extension (`gemini-extension.json` loading `agents/AGENTS.md` context, v1.1.0) and 12 Agent Skills for heterogeneous AI chips and GPU development: Triton/TLE kernel generation and optimization, vLLM-Plugin-FL setup, model migration and verification, and accuracy/performance benchmarking. Apache-2.0. Install: `gemini extensions install https://github.com/flagos-ai/skills`.
 
 ## Development Tools & Utilities
 
@@ -633,6 +635,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [You.com](https://github.com/brainsparker/gemini-cli-youcom) - Gemini CLI extension that adds You.com web search (`you-search`) and page extraction (`you-extract`) through You.com's hosted MCP server. Works without an API key; add a key to use the authenticated endpoint. Install: `gemini extensions install https://github.com/brainsparker/gemini-cli-youcom`.
 - [Arcmira](https://arcmira.com/mcp) - Remote MCP server for Gemini CLI that searches indexed YouTube and podcast transcripts, returns timestamped lines and watch links, and supports mention monitoring. Install with: `gemini mcp add --scope user --transport http arcmira https://mcp.arcmira.com/mcp`
 - [Carbium](https://github.com/carbium-sh/carbium-js) - Local stdio MCP server for Solana, packaged as a Gemini CLI extension: RPC and DAS reads, router quotes, unsigned router transactions, token data and docs search. Quotes and eight public RPC methods work with no key; DAS and the other RPC methods need a service key. MIT. Install: `gemini extensions install https://github.com/carbium-sh/carbium-js`.
+- [GenMagic](https://genmagic.co/gemini?utm_source=awesome-gemini-cli&utm_medium=referral) - Hosted Remote MCP server (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) and Gemini CLI extension (`gemini extensions install https://github.com/founden-bot/gemini-cli-genmagic`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.6, Kling 4.5, Muse Video 2, Wan 3.0, Grok Imagine), images (Nano Banana 3, FLUX 3.1, GPT Image 2.6, Recraft SVG), voiceovers, and Lyria 4 music on one balance ($0 failed renders, $0.50 verified starter credit).
+- [SameFont AI MCP](https://github.com/windycylind/samefont-ai-mcp) - Gemini CLI extension and read-only remote MCP server for planning font-preserving image text edits, removal, and local screenshot redaction.
 
 ## Frameworks
 
