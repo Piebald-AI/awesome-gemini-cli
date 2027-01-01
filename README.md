@@ -400,6 +400,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 - [AI Coding Client Config Generator (Codelux)](https://codelux.io/en/tools/config-generator/?utm_source=awesome-gemini-cli&utm_medium=referral) - Free, 100% browser-local config generator for Gemini CLI (`~/.gemini/.env`, `/v1beta` curl probes, auth troubleshooting) and 10 other AI coding agents with zero API key upload.
 - [Skarn](https://getskarn.com/install/?mtm_campaign=install&mtm_source=awesome-gemini-cli&mtm_medium=referral) - Command-line scanner that reads Gemini CLI session logs and configuration on your machine and reports leaked credentials, risky hooks and risky MCP servers, with detected credentials redacted. Closed source, with a free tier.
 - [chyron](https://github.com/claydugo/chyron) - Hook-driven tmux and psmux pane/window urgency tracker (`chyron install --target gemini` wires Gemini CLI hooks in `~/.gemini/settings.json`) and customizable TOML status line for Antigravity CLI, Claude Code, Codex, OpenCode, Pi, Hermes, and Grok Build. MIT.
+- [AgentBar](https://github.com/michalstrnadel/AgentBar) - macOS menu bar and notch app that shows live Gemini CLI and Antigravity CLI session status through their hooks, alongside Claude Code, Codex and Copilot CLI, whose permission requests it can also answer. MIT.
 
 ## Browser Extensions
 
