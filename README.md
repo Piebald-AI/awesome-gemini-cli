@@ -632,6 +632,7 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [You.com](https://github.com/brainsparker/gemini-cli-youcom) - Gemini CLI extension that adds You.com web search (`you-search`) and page extraction (`you-extract`) through You.com's hosted MCP server. Works without an API key; add a key to use the authenticated endpoint. Install: `gemini extensions install https://github.com/brainsparker/gemini-cli-youcom`.
 - [Arcmira](https://arcmira.com/mcp) - Remote MCP server for Gemini CLI that searches indexed YouTube and podcast transcripts, returns timestamped lines and watch links, and supports mention monitoring. Install with: `gemini mcp add --scope user --transport http arcmira https://mcp.arcmira.com/mcp`
 - [Carbium](https://github.com/carbium-sh/carbium-js) - Local stdio MCP server for Solana, packaged as a Gemini CLI extension: RPC and DAS reads, router quotes, unsigned router transactions, token data and docs search. Quotes and eight public RPC methods work with no key; DAS and the other RPC methods need a service key. MIT. Install: `gemini extensions install https://github.com/carbium-sh/carbium-js`.
+- [SameFont AI MCP](https://github.com/windycylind/samefont-ai-mcp) - Gemini CLI extension and read-only remote MCP server for planning font-preserving image text edits, removal, and local screenshot redaction.
 
 ## Frameworks
 
