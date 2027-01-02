@@ -678,6 +678,8 @@ Educational materials and documentation to try out Gemini CLI if you're new.
 - [Gemini CLI / Antigravity CLI with a custom Gemini endpoint](https://ethan-cur.github.io/claude-code-custom-base-url/gemini/) - Base URL rules (/gemini vs /gemini/v1beta), GEMINI_API_KEY, settings.json and 404 fixes for Gemini CLI, Antigravity CLI, @google/genai and OpenCode. Worked example uses a paid third-party API service that the author runs.
 - [ClickJoy agy CLI Cheat Sheet & Antigravity Hub](https://clickjoy.app/agy-cli-cheatsheet) - Free, browser-local, searchable reference of 87 Antigravity CLI (`agy`) commands, permission modes (`--mode=auto`, `--dangerously-skip-permissions`), and v1.5.30 flags, paired with a 5-step eligibility troubleshooter and 6-client MCP config converter.
 
+- [Gemini CLI Breaking Changes & Changelog (The Late Edition)](https://lidnight.app/en/intel/gemini-cli.html?utm_source=awesome-gemini-cli&utm_medium=referral) - Primary-source guide to Gemini CLI v0.71.0–v0.74.1 breaking changes, Docker sandbox npm/npx opt-in steps, extension SHA-256 reinstallation, MCP OAuth origin checks, and A2A bearer token/loopback auth, with Markdown and Atom feeds.
+
 ## Non-Gemini CLI
 
 Cool projects that don't pertain to Gemini CLI specifically but do utilitize Gemini.
