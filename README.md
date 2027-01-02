@@ -646,6 +646,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [OpenDesign MCP](https://github.com/mishafyi/OpenDesign-MCP) - Gemini CLI extension and local MCP server that finds a ready-made UI component by what it does, among 200,000 for websites, iPhone and Mac apps, and shows the candidates side by side. No API key. Install: `gemini extensions install https://github.com/mishafyi/OpenDesign-MCP`
 - [Apple Docs 2.0 MCP](https://github.com/mishafyi/Apple-Docs-2.0-MCP) - Gemini CLI extension and local MCP server for Apple's API reference, sample code, design and review guidelines and WWDC sessions; it also checks Swift files for outdated APIs. No API key. Install: `gemini extensions install https://github.com/mishafyi/Apple-Docs-2.0-MCP`
 
+- [Duomika MCP](https://duomika.com/for-agents?utm_source=awesome-gemini-cli&utm_medium=referral) ([GitHub](https://github.com/shijie617/duomika-mcp)) - Free, 100% ad-free HTML5/WebGL browser game publishing & discovery Streamable HTTP Remote MCP server (`https://duomika.com/api/mcp`, 17 tools, MIT). Search 750+ live games, read sandbox guardrails, check AI Game Jam leaderboards, and publish or hot-patch up to 20 MB `.zip` builds directly from Gemini CLI (`gemini mcp add --transport http duomika https://duomika.com/api/mcp`).
+
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
