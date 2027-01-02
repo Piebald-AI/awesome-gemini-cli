@@ -94,6 +94,7 @@ Alternative user interfaces and frontends for interacting with Gemini CLI beyond
 - [Codevalanche](https://github.com/Radovar-com/Codevalanche) - Open-source desktop app for Windows and Linux that runs Gemini CLI alongside Claude Code, Codex and local models, with diffs per turn, approvals and parallel agents.
 - [PzzaCode](https://github.com/pzzaworks/pzza-code) - Free, open-source (MIT) macOS app (Apple Silicon) that runs Gemini CLI alongside Claude Code, Codex, OpenCode and 25 more coding agents in a grid of tmux-backed terminals that keep running when the app closes, with git worktree tasks, diff review and remote Mac or Linux devices over SSH
 - [.tandem](https://github.com/mburaksayici/.tandem) - Free, open-source (MIT) desktop app for macOS, Windows and Linux that runs Gemini CLI alongside Claude Code, Codex and other agents, with one queue for approvals.
+- [OpenCognit](https://opencognit.com/?utm_source=awesome-gemini-cli&utm_medium=referral) - Desktop app for Linux, Windows and macOS that runs Gemini CLI in a real terminal alongside Claude Code, Codex, Kimi and other agents, each with your own login. Checks the commands agents run against guardrails, with a task board, an architecture map and an Android companion. No account, no telemetry. Closed-source, free for 4 agents and 2 projects.
 
 ## Forks
 
