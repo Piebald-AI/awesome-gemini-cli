@@ -412,6 +412,7 @@ Tools that enhance your development workflow when using Gemini CLI.
 
 ## Browser Extensions
 
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON locally.
 - [Chat2Local](https://github.com/umbrellayusan/Chat2Local) - Open-source Chrome and Firefox extension + zero-dependency Python 3.10+ local sandbox (`127.0.0.1:18923`) with Reverse MCP File-Sink, letting Antigravity (`agy`), Gemini CLI, Claude Code, and Cursor offload large file generation to logged-in Gemini, Claude, ChatGPT, and DeepSeek web tabs while enforcing a workspace jail, `.env`/key denylist, and `.bridge_backup/` snapshots. MIT. [Docs](https://crypto-winter.xyz/chat2local/?utm_source=awesome-gemini-cli&utm_medium=referral)
 - [Open in AI Agent for Gmail](https://openinaiagent.com/?utm_source=awesome-gemini-cli&utm_medium=referral) - Open-source Chrome, Edge and Firefox extension ([GitHub](https://github.com/thomasoclegg/gmail-to-agent)) that right-clicks single or multiple Gmail threads directly into separate named `gemini -i` or Antigravity (`agy`) sessions in your working folder, plus unread inbox triage up to 25 threads.
 
@@ -674,6 +675,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool?utm_source=awesome-gemini-cli&utm_medium=referral) - Hosted MCP gateway for Gemini CLI: one remote endpoint reaches GitHub, Carbon Forge and other tools you connect once in Zaru; a profile decides which tools each key or client sees, and by default writes such as a push, merge, sent mail or calendar change wait for your approval in Zaru Web. Remote Streamable HTTP with OAuth sign-in or a Bearer API key; free plan. Add with: `gemini mcp add --transport http zaru https://mcp.myzaru.com/mcp/v1`.
 - [ZHITONG Content Distributor](https://app.xingyuzhitong.com) ([Plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins)) - Remote Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`, OAuth 2.1 + PKCE, free tier available) with 51 tools for uploading, scheduling, and managing videos across 15+ social platforms via official APIs. Works with Gemini CLI: `gemini mcp add --transport http zhitong https://app.xingyuzhitong.com/api/agent/mcp`.
 - [Zipline](https://zipline.fast/docs/mcp) - Remote MCP server for GitHub Actions jobs on Zipline's hosted Linux runners: Gemini CLI can list runs, read job logs, rerun jobs, cancel runs and check costs. OAuth sign-in through GitHub, free tier of 12,000 vCPU-minutes a month. Add with: `gemini mcp add --transport http zipline https://zipline.fast/mcp`
+
+- [AugMem](https://github.com/augmentation-ai/augmem) - Local-first AEAD-encrypted persistent memory engine and stdio/HTTP MCP server for Gemini CLI and coding agents using deterministic scripted tools.
 
 ## Frameworks
 
