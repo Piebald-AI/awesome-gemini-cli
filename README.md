@@ -302,6 +302,8 @@ Custom commands and extensions that add new capabilities to Gemini CLI.
 - [Hookdeck](https://github.com/hookdeck/agent-skills) - Official Gemini CLI extension (`gemini-extension.json` + Agent Skills) backed by the hosted Streamable HTTP MCP server (`https://mcp.hookdeck.com`, OAuth) for Hookdeck Event Gateway, Outpost, and Hookdeck Inspect. MIT. Install: `gemini extensions install https://github.com/hookdeck/agent-skills`.
 - [FlagOS Skills](https://github.com/flagos-ai/skills) - Gemini CLI extension (`gemini-extension.json` loading `agents/AGENTS.md` context, v1.1.0) and 12 Agent Skills for heterogeneous AI chips and GPU development: Triton/TLE kernel generation and optimization, vLLM-Plugin-FL setup, model migration and verification, and accuracy/performance benchmarking. Apache-2.0. Install: `gemini extensions install https://github.com/flagos-ai/skills`.
 
+- [All Peril Maps (Hail & Wind Weather Maps)](https://github.com/HalMaor/allperilmaps-gemini-cli) - Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`, and `skills/all-peril-maps/SKILL.md`) connecting to the hosted Streamable HTTP MCP server (`https://app.allhailmaps.com/mcp`) for 50-state U.S. 10-year (`2017–2026`) multi-sensor hail (`0.75"+`), damaging wind, and tornado storm-swath mapping, street-address Date-of-Loss chronology, and 2-page Combined Claim PDFs ([allhailmaps.com](https://allhailmaps.com/?ref=awesomegeminicli&ch=github)). MIT. Install: `gemini extensions install https://github.com/HalMaor/allperilmaps-gemini-cli`.
+
 ## Development Tools & Utilities
 
 Tools that enhance your development workflow when using Gemini CLI.
