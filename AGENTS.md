@@ -17,7 +17,7 @@ No need to disclose affiliation, if any. Most people submit their own projects a
 ## Guidelines
 
 - Entries should be related to Gemini CLI (e.g. use it, build something on top of it, upgrade it in some way, etc.)
-- Add your item to the bottom of the appropriate section
+- Add your item to the appropriate section **in alphabetical order by project name (case-insensitive)**
 
 Then you can optionally add a badge to your project's README:
 
