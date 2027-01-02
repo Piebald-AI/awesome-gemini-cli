@@ -1,0 +1,239 @@
+# Alphabetical check
+#
+# Asks pull request authors to put their entries in alphabetical order. When a
+# PR adds a README entry in the wrong place, the PR gets the `not-alphabetical`
+# label and one comment saying where the entry belongs. When a later push fixes
+# it, the label comes off and the comment turns into a thank-you.
+#
+# Only entries the PR adds are judged, so nobody is asked to fix an entry that
+# was already out of place. Order is by project name within each section,
+# ignoring case, with symbols and digits before letters.
+#
+# Like the star check, this labels and comments rather than failing the run,
+# and finds its own comment again by a hidden HTML marker.
+
+name: Alphabetical check
+
+on:
+  # pull_request_target, not pull_request: submissions come from forks, and a
+  # pull_request run on a fork PR only gets a read-only token, so it could not
+  # label or comment. This is safe only because the job never checks out or
+  # executes anything from the PR: it fetches README.md through the API and
+  # treats it purely as text. Keep it that way.
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+  # Manual sweep over every open PR.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # Labels and comments on pull requests go through the Issues API.
+  issues: write
+  pull-requests: write
+
+# One run at a time per PR, so that after several quick pushes the run for the
+# newest one finishes last and decides the label.
+concurrency:
+  group: alphabetical-check-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  alphabetical-check:
+    runs-on: ubuntu-latest
+    steps:
+      # Pinned to a commit SHA, not a tag, because this job holds a write
+      # token on a repo that strangers open PRs against.
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          # PR data and README text are untrusted. Read them at runtime only;
+          # never splice workflow expressions into this script.
+          script: |
+            const LABEL = 'not-alphabetical';
+            const MARKER = '<!-- alphabetical-check -->';
+            const BOT = 'github-actions[bot]';
+            const MAX_LISTED = 10;
+            const { owner, repo } = context.repo;
+
+            // Plain code-unit comparison rather than localeCompare, which
+            // ignores or reorders punctuation depending on the locale data.
+            const key = (name) => name.toLowerCase();
+            const inOrder = (a, b) => key(a) <= key(b);
+
+            // Map of section heading -> entry names, in document order. The
+            // table of contents follows section order, so it's skipped.
+            function parseSections(markdown) {
+              const sections = new Map();
+              let current = null;
+              for (const line of markdown.split(/\r?\n/)) {
+                const heading = line.match(/^#{1,6}\s+(.+?)\s*$/);
+                if (heading) {
+                  current = heading[1];
+                  continue;
+                }
+                if (current === null || current === 'Contents') continue;
+                const entry = line.match(/^[-*]\s+\[([^\]]+)\]\(/);
+                if (!entry) continue;
+                if (!sections.has(current)) sections.set(current, []);
+                sections.get(current).push(entry[1].trim());
+              }
+              return sections;
+            }
+
+            // Entries in `after` but not `before` that are out of place, each
+            // with the entry it should follow (null: first in its section).
+            function findMisplaced(before, after) {
+              const misplaced = [];
+              for (const [section, names] of after) {
+                const known = new Set((before.get(section) ?? []).map(key));
+                const isNew = (name) => !known.has(key(name));
+                // Compare each new entry with the nearest existing entries
+                // around it, and with the last new one that was placed
+                // correctly. Comparing plain neighbors would also blame a
+                // correct entry for sitting next to a misplaced one.
+                let previous = null;
+                names.forEach((name, i) => {
+                  if (!isNew(name)) {
+                    previous = name;
+                    return;
+                  }
+                  const next = names.slice(i + 1).find((n) => !isNew(n));
+                  if ((previous === null || inOrder(previous, name)) &&
+                      (next === undefined || inOrder(name, next))) {
+                    previous = name;
+                    return;
+                  }
+                  const others = names.filter((_, j) => j !== i);
+                  const earlier = others.filter((n) => inOrder(n, name));
+                  const follows = earlier.length
+                    ? earlier.reduce((a, b) => (inOrder(a, b) ? b : a))
+                    : null;
+                  misplaced.push({ section, name, follows });
+                });
+              }
+              return misplaced;
+            }
+
+            async function readReadme(ref) {
+              const { data } = await github.rest.repos.getContent({
+                owner, repo, path: 'README.md', ref, mediaType: { format: 'raw' },
+              });
+              return parseSections(data);
+            }
+
+            // Names come from the PR, so show them as inline code: that stops
+            // them from @-mentioning people or adding links in our comment.
+            const code = (text) => {
+              const clean = text.replace(/`/g, '');
+              return `\`${clean.length > 100 ? `${clean.slice(0, 100)}…` : clean}\``;
+            };
+
+            function askBody(login, misplaced, baseRef) {
+              const lines = misplaced.slice(0, MAX_LISTED).map(({ section, name, follows }) =>
+                `- ${code(name)} in ${code(section)} should ` +
+                  (follows === null ? 'come first in the section' : `go right after ${code(follows)}`));
+              if (misplaced.length > MAX_LISTED) {
+                lines.push(`- …and ${misplaced.length - MAX_LISTED} more`);
+              }
+              return [
+                MARKER,
+                `Thanks for the submission @${login}! Entries in each section are sorted ` +
+                  "alphabetically by project name (ignoring case), and this PR isn't quite in order yet:",
+                '',
+                ...lines,
+                '',
+                `Please move ${misplaced.length === 1 ? 'it' : 'them'} and push to this PR. ` +
+                  `The \`${LABEL}\` label comes off by itself once the order is right. ` +
+                  `If the list in your branch isn't sorted, merge the latest \`${baseRef}\` into it first.`,
+              ].join('\n');
+            }
+
+            const thanksBody = [
+              MARKER,
+              `Thanks, the order looks right now! The \`${LABEL}\` label has been removed.`,
+            ].join('\n');
+
+            // Labels must exist before they can be added; create it on first
+            // use so the workflow works on a fresh repo with no setup.
+            async function ensureLabel() {
+              try {
+                await github.rest.issues.getLabel({ owner, repo, name: LABEL });
+              } catch (err) {
+                if (err.status !== 404) throw err;
+                await github.rest.issues.createLabel({
+                  owner, repo, name: LABEL, color: 'fbca04',
+                  description: "PR adds an entry that isn't in alphabetical order",
+                });
+              }
+            }
+
+            // Edit our earlier comment if there is one, skipping the write if
+            // it already says exactly this. Matching on the bot author too
+            // means a human quoting the marker can't confuse us.
+            async function upsertComment(number, body, { createIfMissing }) {
+              const comments = await github.paginate(github.rest.issues.listComments, {
+                owner, repo, issue_number: number, per_page: 100,
+              });
+              const existing = comments.find((c) => c.user?.login === BOT && c.body?.includes(MARKER));
+              if (existing) {
+                if (existing.body !== body) {
+                  await github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body });
+                }
+              } else if (createIfMissing) {
+                await github.rest.issues.createComment({ owner, repo, issue_number: number, body });
+              }
+            }
+
+            async function flag(pr, misplaced) {
+              await ensureLabel();
+              await github.rest.issues.addLabels({ owner, repo, issue_number: pr.number, labels: [LABEL] });
+              await upsertComment(pr.number, askBody(pr.user.login, misplaced, pr.base.ref), { createIfMissing: true });
+              core.info(`#${pr.number}: flagged ${misplaced.length} misplaced entries`);
+            }
+
+            async function clear(pr) {
+              // Always try the removal instead of trusting the labels in the
+              // event payload: a queued run's payload can predate the label.
+              try {
+                await github.rest.issues.removeLabel({ owner, repo, issue_number: pr.number, name: LABEL });
+              } catch (err) {
+                if (err.status !== 404) throw err;
+              }
+              await upsertComment(pr.number, thanksBody, { createIfMissing: false });
+              core.info(`#${pr.number}: order is fine`);
+            }
+
+            async function check(pr) {
+              // Compare with the commit the PR branched from, not the tip of
+              // the base branch. Otherwise, entries since removed from the
+              // base would look like ones this PR adds. Fork commits are
+              // readable through this repo because the PR's refs live here.
+              const { data: comparison } = await github.rest.repos.compareCommitsWithBasehead({
+                owner, repo, basehead: `${pr.base.ref}...${pr.head.sha}`, per_page: 1,
+              });
+              const before = await readReadme(comparison.merge_base_commit.sha);
+              const after = await readReadme(pr.head.sha);
+              const misplaced = findMisplaced(before, after);
+              if (misplaced.length) {
+                await flag(pr, misplaced);
+              } else {
+                await clear(pr);
+              }
+            }
+
+            switch (context.eventName) {
+              case 'pull_request_target':
+                await check(context.payload.pull_request);
+                break;
+
+              case 'workflow_dispatch': {
+                const prs = await github.paginate(github.rest.pulls.list, {
+                  owner, repo, state: 'open', per_page: 100,
+                });
+                for (const pr of prs) await check(pr);
+                break;
+              }
+
+              default:
+                // Tripwire for a trigger added to `on:` without a branch here.
+                core.setFailed(`Unhandled event: ${context.eventName}`);
+            }
