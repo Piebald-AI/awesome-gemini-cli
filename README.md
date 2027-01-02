@@ -420,6 +420,7 @@ Services that expose Gemini CLI functionality through standard API protocols.
 - [Tokens On Me](https://tokens-on.me/) - Hosted gateway for workshops, courses, and hackathons: the organizer connects a provider API key and shares one link, and each participant runs Gemini CLI with their own token, budget, and end date, without seeing the key. Account required; the first allowance has no service fee, then paid. Also works with Claude Code and Codex.
 - [Gemini App2API](https://github.com/ShawTim/gemini-app2api) - Zero-dependency Node.js 4-protocol gateway (`/v1beta/models/*`, `/v1/*`, `/v1/messages`, `/mcp`) and multimodal generation hub (Nano Banana images, Lyria 3.5 music, Veo video) that runs official Gemini CLI via `GOOGLE_GEMINI_BASE_URL` over direct Google OAuth HTTP/2 with multi-account pooling and failover.
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted gateway that answers Gemini CLI on the Gemini API with any model of the project. Setup: https://docs.kaeso.app/coding-agents/gemini-cli
+- [kvfuse](https://github.com/Krimchanin/kvfuse) - Zero-dependency Go reverse proxy (`kvfuse wrap -- gemini`) that heals LLM KV-cache prefix busts, trips runaway agent loops, replays costs across 6 models, and serves a 50-language offline dashboard.
 
 ## Prompts
 
