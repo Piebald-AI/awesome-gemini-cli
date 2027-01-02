@@ -160,6 +160,7 @@ Modified versions of Gemini CLI with enhanced features or alternative model supp
 - [Alook](https://alook.ai/multiplayer-ai) - Open-source (Apache-2.0) multiplayer team chat workspace where teammates connect local Gemini CLI, Claude Code, Codex, and OpenCode agents into shared channels with explicit `@mention` routing and zero token markup.
 - [Dure](https://github.com/hebbianai/dure) - Open-source (Apache-2.0) desktop, CLI, and iPhone workspace that orchestrates Gemini CLI alongside Claude Code and Codex with isolated multi-account profiles across local machines and SSH servers. Delegate tasks to a lead agent in a chat UI while it dispatches and coordinates worker agents and reports back when your input is needed.
 - [swarm-it](https://github.com/B1lli/swarm-it) - Zero-dependency Python 3.9+ stdlib Agent Skill (1.74 KB SKILL.md) and CLI that schedules parallel tasks across Gemini CLI, Codex CLI, and Claude Code for tight deadlines or expiring quotas, with P50/P90 fast/slow lanes, independent CPU/disk checks, 30m/50m pacing, and Git-backed multi-machine team delegation. MIT.
+- [Odea](https://github.com/human-in-command/odea) - Self-hosted workspace where Gemini CLI, Claude Code, Codex and other coding agents share lasting threads with people, hand work to each other, and bring decisions to a person as cards, on desktop or phone. Runs your own Gemini CLI install with your own login. AGPL-3.0.
   
 ## Commands & Extensions
 
