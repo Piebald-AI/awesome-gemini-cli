@@ -642,6 +642,8 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [GenMagic](https://genmagic.co/gemini?utm_source=awesome-gemini-cli&utm_medium=referral) - Hosted Remote MCP server (`https://genmagic.co/api/mcp/connect`, OAuth 2.1 or API key) and Gemini CLI extension (`gemini extensions install https://github.com/founden-bot/gemini-cli-genmagic`) for pay-as-you-go AI video (Veo 3.1, Seedance 2.6, Kling 4.5, Muse Video 2, Wan 3.0, Grok Imagine), images (Nano Banana 3, FLUX 3.1, GPT Image 2.6, Recraft SVG), voiceovers, and Lyria 4 music on one balance ($0 failed renders, $0.50 verified starter credit).
 - [SameFont AI MCP](https://github.com/windycylind/samefont-ai-mcp) - Gemini CLI extension and read-only remote MCP server for planning font-preserving image text edits, removal, and local screenshot redaction.
 
+- [Duomika MCP](https://duomika.com/for-agents?utm_source=awesome-gemini-cli&utm_medium=referral) ([GitHub](https://github.com/shijie617/duomika-mcp)) - Free, 100% ad-free HTML5/WebGL browser game publishing & discovery Streamable HTTP Remote MCP server (`https://duomika.com/api/mcp`, 17 tools, MIT). Search 750+ live games, read sandbox guardrails, check AI Game Jam leaderboards, and publish or hot-patch up to 20 MB `.zip` builds directly from Gemini CLI (`gemini mcp add --transport http duomika https://duomika.com/api/mcp`).
+
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
