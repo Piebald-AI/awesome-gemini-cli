@@ -676,8 +676,6 @@ Model Context Protocol servers that enable Gemini CLI integration with other AI 
 - [ZHITONG Content Distributor](https://app.xingyuzhitong.com) ([Plugins](https://github.com/HUHANWEN09/zhitong-agent-plugins)) - Remote Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`, OAuth 2.1 + PKCE, free tier available) with 51 tools for uploading, scheduling, and managing videos across 15+ social platforms via official APIs. Works with Gemini CLI: `gemini mcp add --transport http zhitong https://app.xingyuzhitong.com/api/agent/mcp`.
 - [Zipline](https://zipline.fast/docs/mcp) - Remote MCP server for GitHub Actions jobs on Zipline's hosted Linux runners: Gemini CLI can list runs, read job logs, rerun jobs, cancel runs and check costs. OAuth sign-in through GitHub, free tier of 12,000 vCPU-minutes a month. Add with: `gemini mcp add --transport http zipline https://zipline.fast/mcp`
 
-- [AugMem](https://github.com/augmentation-ai/augmem) - Local-first AEAD-encrypted persistent memory engine and stdio/HTTP MCP server for Gemini CLI and coding agents using deterministic scripted tools.
-
 ## Frameworks
 
 Frameworks for building AI-powered development workflows with Gemini CLI.
